@@ -1,0 +1,8 @@
+services:
+  sochigu-docs:
+    build: .
+    container_name: sochigu-docs
+    restart: unless-stopped
+    ports:
+      - "8080:80"
+    # Если нужен другой порт — меняй левую часть, например "3000:80"

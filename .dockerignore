@@ -1,0 +1,9 @@
+node_modules
+src
+*.jsx
+*.js
+!nginx.conf
+package*.json
+vite.config.js
+README.md
+.git
